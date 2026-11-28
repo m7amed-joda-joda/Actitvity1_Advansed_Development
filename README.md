@@ -1,3 +1,5 @@
+### Name: Mohammed Jouda
+### ID: 120234788
 ### 1.Splash Screen
 ![Splash Screen](screenshots/Splash.png)
 
