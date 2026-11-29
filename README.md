@@ -11,3 +11,9 @@
 
 ### 4.Categories Screen
 ![Sign Up Confirmed Screen](screenshots/Categories.png)
+
+### 5.Bottom Bar
+![Bottom Bar Acitvity](screenshots/bottomBar.png)
+
+### 5.Bottom Bar helping with Ai
+![Bottom Bar with Ai Acitvity](screenshots/bottomBar_ai.png)
